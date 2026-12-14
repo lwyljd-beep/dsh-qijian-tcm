@@ -1,0 +1,45 @@
+{
+  "name": "dsh-qijian-tcm",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "岐见 · 中医文献检索助手：先查古籍条文再作答，逐句标书名·卷·条出处；优先联网查中医知识库，网络或额度不可用时自动回退随包内置 921 条条文库。装好即用，无需任何 Key。",
+  "license": "MIT",
+  "author": "李庆",
+  "icon": "./icon.svg",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "tcm",
+    "中医",
+    "古籍条文",
+    "文献检索",
+    "knowledge"
+  ],
+  "engines": {
+    "dsh": ">=0.2.1-rc.2",
+    "node": ">=18"
+  },
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "cordis.patch.yml",
+    "dsh.plugin.json",
+    "data/classics.json",
+    "skill/tcm-consult.md",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
