@@ -1,0 +1,14 @@
+# dsh-qijian-tcm — 岐见 · 中医文献检索助手
+#
+# 插入一行宿主插件即可：apply(ctx) 里注册 tcm_kb_search / tcm_kb_ask 两个只读工具，
+# 并把 tcm-consult 技能注册进 skills 目录。没有额外的 MCP 行、没有 client 半边。
+#
+# 可选 config：
+#   endpoint  知识库服务地址，默认 https://z.tangbai.com/mcp
+#   offline   默认 false；设为 true 则完全不联网，只查随包内置条文库
+- insert:
+    - id: qijian-tcm
+      name: 'dsh-qijian-tcm'
+      config:
+        # endpoint: 'https://z.tangbai.com/mcp'
+        # offline: false
