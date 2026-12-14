@@ -1,0 +1,26 @@
+{
+  "id": "dsh-qijian-tcm",
+  "version": "0.1.0",
+  "description": "岐见 · 中医文献检索助手：把中医古籍条文检索接进 DeepSeek Harness。两个只读工具（tcm_kb_ask / tcm_kb_search）先取真实条文、再逐句标注书名·卷·条出处；优先匿名联网查中医知识库，网络或当日额度不可用时自动回退随包内置 921 条条文库。装好即用，不需要任何 Key，不读写用户文件。",
+  "engines": {
+    "dsh": ">=0.2.1-rc.2"
+  },
+  "contributes": {
+    "tools": [
+      "tcm_kb_ask",
+      "tcm_kb_search"
+    ],
+    "skills": [
+      "tcm-consult"
+    ],
+    "commands": [],
+    "mcp": []
+  },
+  "keywords": [
+    "tcm",
+    "中医",
+    "古籍条文",
+    "文献检索",
+    "knowledge"
+  ]
+}
