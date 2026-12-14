@@ -57,3 +57,7 @@ dsh plugin --profile web add dsh-qijian-tcm
 ## 许可
 
 MIT。古籍条文属公有领域。
+
+## 收录声明
+
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
